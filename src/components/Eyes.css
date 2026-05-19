@@ -1,0 +1,60 @@
+.eyes-section {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.eyes-container {
+  width: 100%;
+  height: 100%;
+  background-image: url('https://ochi.design/wp-content/uploads/2022/05/Top-Viewbbcbv-1-1440x921.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.play-text {
+  display: none;
+}
+
+.eyes {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 40px;
+}
+
+.eye {
+  width: 15vw;
+  height: 15vw;
+  border-radius: 50%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pupil {
+  width: 60%;
+  height: 60%;
+  background-color: #212121;
+  border-radius: 50%;
+  position: relative;
+}
+
+.iris {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 20px;
+}
+
+.iris .dot {
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+  border-radius: 50%;
+}

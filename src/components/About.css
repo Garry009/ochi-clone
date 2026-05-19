@@ -1,0 +1,95 @@
+.about-container {
+  width: 100%;
+  background-color: var(--color-primary);
+  padding: 100px 5vw;
+  color: #000;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  margin-top: -24px;
+  position: relative;
+  z-index: 10;
+}
+
+.about-heading {
+  font-family: var(--font-body);
+  font-size: 4vw;
+  line-height: 1.1;
+  font-weight: 400;
+  text-transform: none;
+  max-width: 90%;
+  margin-bottom: 60px;
+}
+
+.about-details {
+  border-top: 1px solid rgba(0,0,0,0.2);
+  border-bottom: 1px solid rgba(0,0,0,0.2);
+  display: flex;
+  padding: 40px 0;
+  font-size: 16px;
+}
+
+.detail-col {
+  flex: 1;
+}
+
+.middle-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-right: 20%;
+}
+
+.links-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 10%;
+}
+
+.links-col ul {
+  margin-top: 16px;
+}
+
+.links-col li {
+  margin-bottom: 8px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.about-footer {
+  display: flex;
+  padding-top: 40px;
+}
+
+.approach {
+  flex: 1;
+}
+
+.approach h2 {
+  font-family: var(--font-body);
+  font-size: 50px;
+  font-weight: 400;
+  text-transform: none;
+  margin-bottom: 24px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #fff;
+  border-radius: 50%;
+  margin-left: 8px;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 70vh;
+  background-color: #b0c955;
+  background-image: url('https://ochi.design/wp-content/uploads/2022/05/Homepage-Photo-663x469.jpg');
+  background-size: cover;
+  border-radius: 24px;
+}
